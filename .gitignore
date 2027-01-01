@@ -1,2 +1,5 @@
 web-ext-artifacts/
 *.zip
+node_modules/
+.output/
+.wxt/

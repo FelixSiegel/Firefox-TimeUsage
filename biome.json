@@ -1,0 +1,37 @@
+{
+    "$schema": "https://biomejs.dev/schemas/1.9.4/schema.json",
+    "files": {
+        "ignore": [
+            "node_modules",
+            ".output",
+            ".wxt",
+            "web-ext-artifacts",
+            "popup/chart.js",
+            "background-script.js",
+            "popup/popup_main.js",
+            "popup/data_page.js",
+            "popup/settings_page.js",
+            "popup/css",
+            "popup/style.css",
+            "manifest.json",
+            "web-ext-config.mjs"
+        ]
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "recommended": true
+        }
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "double",
+            "semicolons": "always"
+        }
+    }
+}
