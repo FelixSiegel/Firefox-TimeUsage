@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/ranking.css">
+    <link rel="stylesheet" href="css/stats.css">
     <link rel="stylesheet" href="style.css">
     <script src="chart.js"></script>
 </head>
@@ -14,7 +15,7 @@
         <div class="header">
             <p class="logo">BrowserTime</p>
         </div>
-        <div class="ranking-list" id="ranking_list">
+        <div class="content" id="ranking_list">
             <div id="stats_panel">
                 <div id="date"></div>
                 <div id="totaltime"></div>
@@ -39,44 +40,44 @@
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
                     <g transform="translate(3.2,3.2) scale(0.6)">
                         <path
-                            d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1v-3zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V2z" fill="#fff" />
+                            d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1v-3zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V2z"
+                            fill="#fff" />
                     </g>
                 </svg>
             </button>
             <button id="settings_btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
                     <path
-                        d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z" fill="#fff"/>
+                        d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z"
+                        fill="#fff" />
                     <path
-                        d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z" fill="#fff" />
+                        d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z"
+                        fill="#fff" />
                 </svg>
             </button>
         </div>
     </div>
-    </div>
     <div class="page closed" id="statistic_page" data-changes="true">
         <div class="header">
-            <div class="arrow_back" style="height: 100%;">
+            <div class="navigate_home">
                 <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                     <path
                         d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z" />
                 </svg>
             </div>
-            <div style="display: flex; align-items: center; height: 100%; width: 100%;">
-                <p style="margin: 0px 0px 0px 15px; font-weight: 600; font-size: 18px;">Stats</p>
-            </div>
+            <p class="title">Stats</p>
         </div>
-        <div class="page-content" id="stats_pagecontent">
-            <div class="calendar-selector-wrapper">
-                <div class="calendar-selector-bar">
-                    <div class="calendar-selector" data-func="slide" data-timestamp="" id="start_date">
+        <div class="content" id="stats_pagecontent">
+            <div class="calendar-wrapper">
+                <div class="calendar-bar wrapper">
+                    <div class="calendar-bar" data-func="slide" data-timestamp="" id="start_date">
                         <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                             <path fill-rule="evenodd"
                                 d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0" />
                         </svg>
                     </div>
-                    <div class="calendar-selector" data-func="selector" id="date_selector"></div>
-                    <div class="calendar-selector" data-func="slide" data-timestamp="" id="end_date">
+                    <div class="calendar-bar" data-func="selector" id="date_selector"></div>
+                    <div class="calendar-bar" data-func="slide" data-timestamp="" id="end_date">
                         <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                             <path fill-rule="evenodd"
                                 d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708" />
@@ -84,15 +85,15 @@
                     </div>
                 </div>
                 <div class="calendar">
-                    <div class="calendar-header">
-                        <div class="calendar-header-btn" id="calendar_prev_month">
+                    <div class="header">
+                        <div class="div-button" id="calendar_prev_month">
                             <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                                 <path fill-rule="evenodd"
                                     d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0" />
                             </svg>
                         </div>
                         <p id="calendar_month" data-timestamp=""></p>
-                        <div class="calendar-header-btn" id="calendar_next_month">
+                        <div class="div-button" id="calendar_next_month">
                             <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                                 <path fill-rule="evenodd"
                                     d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708" />
@@ -116,20 +117,19 @@
                 </div>
             </div>
             <div class="chart-box">
-                <p style="font-weight: 600;">Common infos for <a id="date_string"
-                        style="font-weight: 600 !important;"></a></p>
-                <p style="font-weight: 300;"><a id="page_amount"></a> page(s) used today...<br><a id="time_spent"></a>
+                <p>Common infos for <a id="date_string"></a></p>
+                <p><a id="page_amount"></a> page(s) used today...<br><a id="time_spent"></a>
                     spent today...</p>
             </div>
             <div class="chart-box" id="general">
-                <p style="font-weight: 600;">General overview of today</p>
-                <p style="font-weight: 300;">Shows the current usage time of the websites clearly in a pie chart.
+                <p>General overview of today</p>
+                <p>Shows the current usage time of the websites clearly in a pie chart.
                     (Values are in seconds)</p>
                 <canvas id="generalOverview"></canvas>
             </div>
             <div class="chart-box" id="media">
-                <p style="font-weight: 600;">Media overview</p>
-                <p style="font-weight: 300;">Shows the distribution of time spent on different media types (in
+                <p>Media overview</p>
+                <p>Shows the distribution of time spent on different media types (in
                     seconds)</p>
                 <canvas id="mediaOverview"></canvas>
             </div>
@@ -137,15 +137,13 @@
     </div>
     <div class="page closed" id="settings_page">
         <div class="header">
-            <div class="arrow_back" style="height: 100%;">
+            <div class="navigate_home">
                 <svg xmlns="http://www.w3.org/2000/svg" height="60%" fill="#8b949e" viewBox="0 0 16 16">
                     <path
                         d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z" />
                 </svg>
             </div>
-            <div style="display: flex; align-items: center; height: 100%; width: 100%;">
-                <p style="margin: 0px 0px 0px 15px; font-weight: 600; font-size: 18px;">Settings</p>
-            </div>
+            <p class="title">Settings</p>
         </div>
         <div class="content">
             <div class="settings-box">

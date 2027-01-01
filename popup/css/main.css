@@ -13,7 +13,9 @@
     --bg-color: #0d1117;
     --contrast-color-1: #161b22;
     --contrast-color-2: #20252b;
-    --contrast-color-3: #3b3f44;
+    --contrast-color-3: #30363d;
+    --contrast-color-4: #3b3f44;
+    --contrast-color-5: #8b949e;
     --navbar-color: #272c33;
     --window-height: 500px;
     --window-width: 300px;
@@ -52,6 +54,17 @@ html, body {
     height: 100%;
     transition: all 0.3s;
     overflow: hidden;
+}
+
+.page .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+    gap: 10px;
+    overflow-y: auto;
 }
 
 .header {

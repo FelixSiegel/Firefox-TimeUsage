@@ -254,5 +254,5 @@ function navigateToMain() {
     settings_page.classList.add("closed");
 }
 
-document.querySelectorAll('.arrow_back').forEach(item => { item.onclick = navigateToMain })
+document.querySelectorAll('.navigate_home').forEach(item => { item.onclick = navigateToMain })
 window.onload = refreshStartpage;
